@@ -1,0 +1,308 @@
+// ==========================================================================
+// RETÓRICA - CTA / Contact Section (Light Theme)
+// ==========================================================================
+
+.contact {
+  padding: $section-padding-mobile 0;
+  background: $color-bg-surface;
+
+  @media (min-width: $breakpoint-md) {
+    padding: $section-padding-tablet 0;
+  }
+
+  @media (min-width: $breakpoint-lg) {
+    padding: $section-padding-desktop 0;
+  }
+
+  &__wrapper {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $space-12;
+
+    @media (min-width: $breakpoint-lg) {
+      grid-template-columns: 1fr 1fr;
+      gap: $space-16;
+      align-items: start;
+    }
+  }
+
+  &__info {
+    @media (min-width: $breakpoint-lg) {
+      position: sticky;
+      top: 120px;
+    }
+  }
+
+  &__options {
+    display: flex;
+    flex-direction: column;
+    gap: $space-6;
+    margin-top: $space-10;
+  }
+
+  &__option {
+    display: flex;
+    gap: $space-4;
+    padding: $space-5;
+    background: $color-bg-elevated;
+    border: 1px solid $color-border;
+    border-radius: $radius-lg;
+    box-shadow: $shadow-sm;
+    transition: all $transition-base $ease-out;
+
+    &:hover {
+      border-color: rgba($color-accent, 0.3);
+      box-shadow: $shadow-md;
+    }
+  }
+
+  &__option-icon {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: $color-accent-subtle;
+    border-radius: $radius-md;
+
+    svg {
+      width: 20px;
+      height: 20px;
+      color: $color-accent;
+    }
+  }
+
+  &__option-content {
+    flex: 1;
+  }
+
+  &__option-title {
+    font-family: $font-heading;
+    font-size: $font-size-base;
+    font-weight: $font-weight-semibold;
+    color: $color-text-primary;
+    margin-bottom: $space-1;
+  }
+
+  &__option-text {
+    font-family: $font-body;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-regular;
+    line-height: $line-height-normal;
+    color: $color-text-muted;
+
+    .link {
+      color: $color-text-secondary;
+      transition: color $transition-fast $ease-out;
+
+      &:hover {
+        color: $color-accent;
+      }
+    }
+  }
+
+  &__form-wrapper {
+    padding: $space-8;
+    background: $color-bg-elevated;
+    border: 1px solid $color-border;
+    border-radius: $radius-xl;
+    box-shadow: $shadow-card;
+
+    @media (min-width: $breakpoint-md) {
+      padding: $space-10;
+    }
+  }
+}
+
+// ==========================================================================
+// FORM
+// ==========================================================================
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: $space-5;
+
+  &__row {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $space-5;
+
+    @media (min-width: $breakpoint-sm) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  &__group {
+    display: flex;
+    flex-direction: column;
+    gap: $space-2;
+  }
+
+  &__label {
+    font-family: $font-body;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-medium;
+    color: $color-text-secondary;
+  }
+
+  &__input,
+  &__select,
+  &__textarea {
+    width: 100%;
+    padding: $space-3 $space-4;
+    background: $color-bg-primary;
+    border: 1px solid $color-border;
+    border-radius: $radius-md;
+    font-family: $font-body;
+    font-size: $font-size-base;
+    color: $color-text-primary;
+    transition: all $transition-fast $ease-out;
+
+    &::placeholder {
+      color: $color-text-subtle;
+    }
+
+    &:hover {
+      border-color: $color-text-muted;
+    }
+
+    &:focus {
+      outline: none;
+      border-color: $color-accent;
+      box-shadow: 0 0 0 3px $color-accent-subtle;
+    }
+  }
+
+  &__select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%235C5650' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right $space-3 center;
+    padding-right: $space-10;
+    cursor: pointer;
+
+    option {
+      background: $color-bg-elevated;
+      color: $color-text-primary;
+    }
+  }
+
+  &__textarea {
+    resize: vertical;
+    min-height: 120px;
+  }
+
+  &__note {
+    font-family: $font-body;
+    font-size: $font-size-xs;
+    font-weight: $font-weight-regular;
+    line-height: $line-height-normal;
+    color: $color-text-muted;
+    text-align: center;
+    margin-top: $space-2;
+  }
+}
+
+// ==========================================================================
+// BUTTONS
+// ==========================================================================
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: $space-2;
+  padding: $space-3 $space-6;
+  font-family: $font-body;
+  font-size: $font-size-base;
+  font-weight: $font-weight-medium;
+  line-height: 1.5;
+  border-radius: $radius-lg;
+  cursor: pointer;
+  transition: all $transition-base $ease-out-expo;
+
+  &__icon {
+    width: 18px;
+    height: 18px;
+    transition: transform $transition-fast $ease-out;
+  }
+
+  // Primary button
+  &--primary {
+    background: $color-accent;
+    color: white;
+    border: none;
+    box-shadow: 0 2px 8px rgba($color-accent, 0.25);
+
+    &:hover {
+      background: $color-accent-hover;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 16px rgba($color-accent, 0.3);
+
+      .btn__icon {
+        transform: translateX(2px);
+      }
+    }
+
+    &:active {
+      transform: translateY(0);
+    }
+  }
+
+  // Ghost button
+  &--ghost {
+    background: transparent;
+    color: $color-text-primary;
+    border: 1px solid $color-border;
+
+    &:hover {
+      background: $color-bg-surface;
+      border-color: $color-text-muted;
+    }
+  }
+
+  // Secondary button (dark)
+  &--secondary {
+    background: $color-text-primary;
+    color: $color-bg-primary;
+    border: none;
+
+    &:hover {
+      background: $color-accent;
+      color: white;
+      transform: translateY(-2px);
+    }
+  }
+
+  // Large variant
+  &--large {
+    padding: $space-4 $space-8;
+    font-size: $font-size-md;
+
+    .btn__icon {
+      width: 20px;
+      height: 20px;
+    }
+  }
+
+  // Full width
+  &--full {
+    width: 100%;
+  }
+}
+
+// ==========================================================================
+// LINK STYLES (used in contact options)
+// ==========================================================================
+
+.link {
+  color: $color-accent;
+  text-decoration: none;
+  transition: color $transition-fast $ease-out;
+
+  &:hover {
+    color: $color-accent-hover;
+  }
+}

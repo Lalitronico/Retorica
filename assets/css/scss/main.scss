@@ -1,0 +1,64 @@
+// ==========================================================================
+// RETÓRICA - Main SCSS Entry Point
+// Premium Branding, Publicidad & Social Listening Agency
+// ==========================================================================
+
+// --------------------------------------------------------------------------
+// CONFIGURATION & UTILITIES
+// --------------------------------------------------------------------------
+
+@import 'variables';
+@import 'reset';
+@import 'typography';
+@import 'animations';
+
+// --------------------------------------------------------------------------
+// LAYOUT UTILITIES
+// --------------------------------------------------------------------------
+
+.container {
+  width: 100%;
+  max-width: $container-max-width;
+  margin: 0 auto;
+  padding: 0 $container-padding;
+
+  @media (min-width: $breakpoint-lg) {
+    padding: 0 $container-padding-lg;
+  }
+}
+
+.section {
+  padding: $section-padding-mobile 0;
+
+  @media (min-width: $breakpoint-md) {
+    padding: $section-padding-tablet 0;
+  }
+
+  @media (min-width: $breakpoint-lg) {
+    padding: $section-padding-desktop 0;
+  }
+}
+
+// Visually hidden (for accessibility)
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+// --------------------------------------------------------------------------
+// SECTIONS
+// --------------------------------------------------------------------------
+
+@import 'sections/hero';
+@import 'sections/services';
+@import 'sections/social-listening';
+@import 'sections/approach';
+@import 'sections/cta';
+@import 'sections/footer';

@@ -1,0 +1,154 @@
+// ==========================================================================
+// RETÓRICA - Footer (Dark Contrast)
+// ==========================================================================
+
+.footer {
+  padding: $space-16 0 $space-8;
+  background: $color-bg-contrast;
+  color: $color-text-on-dark;
+
+  @media (min-width: $breakpoint-md) {
+    padding: $space-20 0 $space-10;
+  }
+
+  &__main {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $space-10;
+    margin-bottom: $space-12;
+
+    @media (min-width: $breakpoint-md) {
+      grid-template-columns: 1.5fr 2fr;
+      gap: $space-16;
+    }
+
+    @media (min-width: $breakpoint-lg) {
+      grid-template-columns: 1fr 1.5fr;
+    }
+  }
+
+  &__brand {
+    max-width: 280px;
+  }
+
+  &__logo {
+    display: inline-flex;
+    align-items: center;
+    gap: $space-3;
+    margin-bottom: $space-4;
+    transition: opacity $transition-fast $ease-out;
+
+    &:hover {
+      opacity: 0.8;
+    }
+  }
+
+  &__logo-icon {
+    width: 36px;
+    height: 36px;
+    color: $color-text-on-dark;
+  }
+
+  &__logo-text {
+    font-family: $font-heading;
+    font-size: $font-size-lg;
+    font-weight: $font-weight-semibold;
+    color: $color-text-on-dark;
+    letter-spacing: -0.01em;
+  }
+
+  &__tagline {
+    font-family: $font-body;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-regular;
+    line-height: $line-height-relaxed;
+    color: rgba($color-text-on-dark, 0.6);
+  }
+
+  // Links section
+  &__links {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: $space-8;
+
+    @media (min-width: $breakpoint-sm) {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  &__column {
+    display: flex;
+    flex-direction: column;
+    gap: $space-4;
+  }
+
+  &__heading {
+    font-family: $font-heading;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-semibold;
+    color: $color-text-on-dark;
+    letter-spacing: $letter-spacing-wide;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: $space-3;
+  }
+
+  &__link {
+    font-family: $font-body;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-regular;
+    color: rgba($color-text-on-dark, 0.6);
+    transition: color $transition-fast $ease-out;
+
+    &:hover {
+      color: $color-text-on-dark;
+    }
+  }
+
+  // Bottom section
+  &__bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: $space-4;
+    padding-top: $space-8;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+
+    @media (min-width: $breakpoint-md) {
+      flex-direction: row;
+      justify-content: space-between;
+    }
+  }
+
+  &__copyright {
+    font-family: $font-body;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-regular;
+    color: rgba($color-text-on-dark, 0.5);
+  }
+
+  &__legal {
+    display: flex;
+    align-items: center;
+    gap: $space-4;
+  }
+
+  &__legal-link {
+    font-family: $font-body;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-regular;
+    color: rgba($color-text-on-dark, 0.5);
+    transition: color $transition-fast $ease-out;
+
+    &:hover {
+      color: rgba($color-text-on-dark, 0.8);
+    }
+  }
+
+  &__legal-divider {
+    color: rgba(255, 255, 255, 0.2);
+  }
+}

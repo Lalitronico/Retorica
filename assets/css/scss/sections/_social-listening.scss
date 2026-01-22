@@ -1,0 +1,262 @@
+// ==========================================================================
+// RETÓRICA - Social Listening Section (Dark Contrast)
+// Creates visual break with sophisticated dark section
+// ==========================================================================
+
+.listening {
+  position: relative;
+  padding: $section-padding-mobile 0;
+  background: $color-bg-contrast;
+  color: $color-text-on-dark;
+  overflow: hidden;
+
+  @media (min-width: $breakpoint-md) {
+    padding: $section-padding-tablet 0;
+  }
+
+  @media (min-width: $breakpoint-lg) {
+    padding: $section-padding-desktop 0;
+  }
+
+  // Background pattern
+  &__bg {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+  }
+
+  &__pattern {
+    position: absolute;
+    inset: 0;
+    background-image:
+      radial-gradient(circle at 1px 1px, rgba(255, 255, 255, 0.04) 1px, transparent 0);
+    background-size: 32px 32px;
+
+    // Decorative glow
+    &::after {
+      content: '';
+      position: absolute;
+      top: -20%;
+      right: -10%;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(
+        circle at center,
+        rgba($color-accent, 0.15) 0%,
+        transparent 60%
+      );
+    }
+
+    &::before {
+      content: '';
+      position: absolute;
+      bottom: -20%;
+      left: -10%;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(
+        circle at center,
+        rgba($color-secondary-light, 0.1) 0%,
+        transparent 60%
+      );
+    }
+  }
+
+  // Override section header colors for dark bg
+  .section-header__overline {
+    color: $color-accent-light;
+  }
+
+  .section-header__title {
+    color: $color-text-on-dark;
+  }
+
+  .section-header__description {
+    color: rgba($color-text-on-dark, 0.7);
+  }
+
+  // Feature grid
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $space-6;
+    margin-top: $space-12;
+    margin-bottom: $space-12;
+
+    @media (min-width: $breakpoint-md) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (min-width: $breakpoint-lg) {
+      gap: $space-8;
+    }
+  }
+
+  // Quote section
+  &__quote {
+    margin-bottom: $space-12;
+  }
+
+  // CTA
+  &__cta {
+    text-align: center;
+  }
+}
+
+// ==========================================================================
+// LISTENING CARD (Dark theme)
+// ==========================================================================
+
+.listening-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: $space-6;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: $radius-xl;
+  backdrop-filter: blur(8px);
+  transition: all $transition-base $ease-out-expo;
+
+  @media (min-width: $breakpoint-md) {
+    padding: $space-8;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: $space-6;
+  }
+
+  &:hover {
+    transform: translateY(-2px);
+    border-color: rgba($color-accent, 0.4);
+    background: rgba(255, 255, 255, 0.05);
+
+    .listening-card__number {
+      color: $color-accent;
+    }
+
+    .listening-card__icon {
+      color: $color-accent;
+      transform: scale(1.1);
+    }
+  }
+
+  &__number {
+    font-family: $font-heading;
+    font-size: $font-size-4xl;
+    font-weight: $font-weight-bold;
+    color: rgba(255, 255, 255, 0.15);
+    line-height: 1;
+    margin-bottom: $space-4;
+    transition: color $transition-base $ease-out;
+
+    @media (min-width: $breakpoint-md) {
+      font-size: $font-size-5xl;
+      margin-bottom: 0;
+      flex-shrink: 0;
+    }
+  }
+
+  &__content {
+    flex: 1;
+  }
+
+  &__title {
+    font-family: $font-heading;
+    font-size: $font-size-lg;
+    font-weight: $font-weight-semibold;
+    color: $color-text-on-dark;
+    margin-bottom: $space-2;
+
+    @media (min-width: $breakpoint-md) {
+      font-size: $font-size-xl;
+    }
+  }
+
+  &__text {
+    font-family: $font-body;
+    font-size: $font-size-base;
+    font-weight: $font-weight-regular;
+    line-height: $line-height-relaxed;
+    color: rgba($color-text-on-dark, 0.7);
+  }
+
+  &__icon {
+    display: none;
+    width: 32px;
+    height: 32px;
+    color: rgba(255, 255, 255, 0.4);
+    flex-shrink: 0;
+    transition: all $transition-base $ease-out;
+
+    @media (min-width: $breakpoint-lg) {
+      display: block;
+    }
+  }
+}
+
+// ==========================================================================
+// QUOTE (Dark theme)
+// ==========================================================================
+
+.quote {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: $space-8;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: $radius-xl;
+  text-align: center;
+
+  @media (min-width: $breakpoint-md) {
+    padding: $space-10 $space-12;
+  }
+
+  // Quote marks decoration
+  &::before {
+    content: '"';
+    position: absolute;
+    top: $space-4;
+    left: $space-6;
+    font-family: $font-heading;
+    font-size: 80px;
+    font-weight: $font-weight-bold;
+    color: rgba($color-accent, 0.2);
+    line-height: 1;
+
+    @media (min-width: $breakpoint-md) {
+      font-size: 120px;
+      top: $space-4;
+      left: $space-8;
+    }
+  }
+
+  &__text {
+    position: relative;
+    font-family: $font-body;
+    font-size: $font-size-md;
+    font-weight: $font-weight-regular;
+    line-height: $line-height-relaxed;
+    color: rgba($color-text-on-dark, 0.8);
+    text-wrap: pretty;
+
+    @media (min-width: $breakpoint-md) {
+      font-size: $font-size-lg;
+    }
+
+    strong {
+      color: $color-accent-light;
+      font-weight: $font-weight-semibold;
+    }
+  }
+
+  &__cite {
+    display: block;
+    margin-top: $space-4;
+    font-family: $font-body;
+    font-size: $font-size-sm;
+    font-style: normal;
+    color: rgba($color-text-on-dark, 0.5);
+  }
+}

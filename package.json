@@ -1,0 +1,24 @@
+{
+  "name": "retorica-web",
+  "version": "1.0.0",
+  "description": "Landing page premium para Retórica - Firma de branding, publicidad y social listening",
+  "scripts": {
+    "sass": "sass assets/css/scss/main.scss assets/css/main.css --style=expanded --no-source-map",
+    "sass:watch": "sass assets/css/scss/main.scss assets/css/main.css --watch --style=expanded",
+    "sass:prod": "sass assets/css/scss/main.scss assets/css/main.css --style=compressed --no-source-map",
+    "build": "npm run sass:prod",
+    "dev": "npm run sass:watch"
+  },
+  "devDependencies": {
+    "sass": "^1.69.0"
+  },
+  "keywords": [
+    "branding",
+    "publicidad",
+    "social-listening",
+    "landing-page"
+  ],
+  "author": "Retórica",
+  "license": "UNLICENSED",
+  "private": true
+}

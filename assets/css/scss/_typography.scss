@@ -1,0 +1,220 @@
+// ==========================================================================
+// RETÓRICA - Typography System
+// ==========================================================================
+
+// --------------------------------------------------------------------------
+// HEADINGS
+// --------------------------------------------------------------------------
+
+.heading-display {
+  font-family: $font-heading;
+  font-size: $font-size-display;
+  font-weight: $font-weight-bold;
+  line-height: $line-height-tight;
+  letter-spacing: -0.03em;
+  color: $color-text-primary;
+}
+
+.heading-1 {
+  font-family: $font-heading;
+  font-size: $font-size-5xl;
+  font-weight: $font-weight-bold;
+  line-height: $line-height-tight;
+  letter-spacing: -0.025em;
+  color: $color-text-primary;
+}
+
+.heading-2 {
+  font-family: $font-heading;
+  font-size: $font-size-4xl;
+  font-weight: $font-weight-semibold;
+  line-height: $line-height-tight;
+  letter-spacing: -0.02em;
+  color: $color-text-primary;
+}
+
+.heading-3 {
+  font-family: $font-heading;
+  font-size: $font-size-3xl;
+  font-weight: $font-weight-semibold;
+  line-height: $line-height-snug;
+  letter-spacing: -0.015em;
+  color: $color-text-primary;
+}
+
+.heading-4 {
+  font-family: $font-heading;
+  font-size: $font-size-2xl;
+  font-weight: $font-weight-semibold;
+  line-height: $line-height-snug;
+  letter-spacing: -0.01em;
+  color: $color-text-primary;
+}
+
+.heading-5 {
+  font-family: $font-heading;
+  font-size: $font-size-xl;
+  font-weight: $font-weight-medium;
+  line-height: $line-height-snug;
+  color: $color-text-primary;
+}
+
+.heading-6 {
+  font-family: $font-heading;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-medium;
+  line-height: $line-height-snug;
+  color: $color-text-primary;
+}
+
+// --------------------------------------------------------------------------
+// BODY TEXT
+// --------------------------------------------------------------------------
+
+.text-body {
+  font-family: $font-body;
+  font-size: $font-size-base;
+  font-weight: $font-weight-regular;
+  line-height: $line-height-relaxed;
+  color: $color-text-secondary;
+}
+
+.text-body-lg {
+  font-family: $font-body;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-regular;
+  line-height: $line-height-relaxed;
+  color: $color-text-secondary;
+}
+
+.text-body-sm {
+  font-family: $font-body;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-regular;
+  line-height: $line-height-normal;
+  color: $color-text-secondary;
+}
+
+// --------------------------------------------------------------------------
+// LEAD TEXT
+// --------------------------------------------------------------------------
+
+.text-lead {
+  font-family: $font-body;
+  font-size: $font-size-xl;
+  font-weight: $font-weight-regular;
+  line-height: $line-height-relaxed;
+  color: $color-text-secondary;
+
+  @media (min-width: $breakpoint-md) {
+    font-size: $font-size-2xl;
+  }
+}
+
+// --------------------------------------------------------------------------
+// LABELS & CAPTIONS
+// --------------------------------------------------------------------------
+
+.text-label {
+  font-family: $font-body;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-medium;
+  line-height: $line-height-normal;
+  letter-spacing: $letter-spacing-wider;
+  text-transform: uppercase;
+  color: $color-text-muted;
+}
+
+.text-caption {
+  font-family: $font-body;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-regular;
+  line-height: $line-height-normal;
+  color: $color-text-muted;
+}
+
+.text-overline {
+  font-family: $font-heading;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-semibold;
+  line-height: $line-height-normal;
+  letter-spacing: $letter-spacing-widest;
+  text-transform: uppercase;
+  color: $color-accent;
+}
+
+// --------------------------------------------------------------------------
+// SPECIAL TEXT STYLES
+// --------------------------------------------------------------------------
+
+.text-gradient {
+  background: $gradient-accent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-accent {
+  color: $color-accent;
+}
+
+.text-muted {
+  color: $color-text-muted;
+}
+
+.text-subtle {
+  color: $color-text-subtle;
+}
+
+// --------------------------------------------------------------------------
+// TEXT UTILITIES
+// --------------------------------------------------------------------------
+
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.text-right { text-align: right; }
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.text-pretty {
+  text-wrap: pretty;
+}
+
+// Max width for readable text
+.text-readable {
+  max-width: 65ch;
+}
+
+.text-readable-wide {
+  max-width: 75ch;
+}
+
+// --------------------------------------------------------------------------
+// LINKS
+// --------------------------------------------------------------------------
+
+.link {
+  color: $color-accent;
+  text-decoration: none;
+  transition: color $transition-fast $ease-out;
+
+  &:hover {
+    color: $color-accent-hover;
+  }
+}
+
+.link-underline {
+  color: $color-text-primary;
+  text-decoration: none;
+  background-image: linear-gradient(to right, $color-accent, $color-accent);
+  background-size: 0% 1px;
+  background-position: left bottom;
+  background-repeat: no-repeat;
+  transition: background-size $transition-base $ease-out;
+
+  &:hover {
+    background-size: 100% 1px;
+  }
+}

@@ -1,0 +1,172 @@
+// ==========================================================================
+// RETÓRICA - Approach / Timeline Section (Light Theme)
+// ==========================================================================
+
+.approach {
+  padding: $section-padding-mobile 0;
+  background: $color-bg-primary;
+
+  @media (min-width: $breakpoint-md) {
+    padding: $section-padding-tablet 0;
+  }
+
+  @media (min-width: $breakpoint-lg) {
+    padding: $section-padding-desktop 0;
+  }
+}
+
+// ==========================================================================
+// TIMELINE
+// ==========================================================================
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  margin-top: $space-12;
+  gap: $space-8;
+
+  @media (min-width: $breakpoint-lg) {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 0;
+  }
+
+  &__step {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: $space-6;
+    background: $color-bg-elevated;
+    border: 1px solid $color-border;
+    border-radius: $radius-xl;
+    box-shadow: $shadow-card;
+    transition: all $transition-base $ease-out-expo;
+
+    @media (min-width: $breakpoint-lg) {
+      flex: 1;
+      padding: $space-8 $space-6;
+      background: transparent;
+      border: none;
+      box-shadow: none;
+      border-radius: 0;
+    }
+
+    &:hover {
+      .timeline__number {
+        color: $color-accent;
+        transform: scale(1.05);
+      }
+
+      @media (min-width: $breakpoint-lg) {
+        .timeline__content {
+          transform: translateY(-4px);
+        }
+      }
+    }
+  }
+
+  &__number {
+    font-family: $font-heading;
+    font-size: $font-size-display;
+    font-weight: $font-weight-bold;
+    color: $color-border;
+    line-height: 1;
+    margin-bottom: $space-6;
+    transition: all $transition-base $ease-out-expo;
+
+    @media (min-width: $breakpoint-lg) {
+      font-size: clamp(4rem, 8vw, 7rem);
+      color: rgba($color-accent, 0.1);
+    }
+  }
+
+  &__content {
+    max-width: 280px;
+    transition: transform $transition-base $ease-out-expo;
+
+    @media (min-width: $breakpoint-lg) {
+      padding: $space-6;
+      background: $color-bg-elevated;
+      border: 1px solid $color-border;
+      border-radius: $radius-lg;
+      box-shadow: $shadow-card;
+    }
+  }
+
+  &__title {
+    font-family: $font-heading;
+    font-size: $font-size-xl;
+    font-weight: $font-weight-semibold;
+    color: $color-text-primary;
+    margin-bottom: $space-3;
+
+    @media (min-width: $breakpoint-md) {
+      font-size: $font-size-2xl;
+    }
+  }
+
+  &__text {
+    font-family: $font-body;
+    font-size: $font-size-base;
+    font-weight: $font-weight-regular;
+    line-height: $line-height-relaxed;
+    color: $color-text-secondary;
+  }
+
+  // Connecting line
+  &__line {
+    display: none;
+
+    @media (min-width: $breakpoint-lg) {
+      display: block;
+      position: absolute;
+      top: 3.5rem;
+      right: 0;
+      transform: translateX(50%);
+      width: 80px;
+      height: 2px;
+      background: linear-gradient(
+        to right,
+        $color-border,
+        rgba($color-accent, 0.4),
+        $color-border
+      );
+
+      // Arrow at the end
+      &::after {
+        content: '';
+        position: absolute;
+        right: 0;
+        top: 50%;
+        transform: translateY(-50%) rotate(45deg);
+        width: 8px;
+        height: 8px;
+        border-top: 2px solid $color-accent;
+        border-right: 2px solid $color-accent;
+      }
+    }
+  }
+
+  // Mobile version - vertical line
+  &__step:not(:last-child) {
+    @media (max-width: $breakpoint-lg - 1) {
+      &::after {
+        content: '';
+        position: absolute;
+        bottom: -$space-4;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 2px;
+        height: 32px;
+        background: linear-gradient(
+          to bottom,
+          $color-border,
+          rgba($color-accent, 0.3),
+          $color-border
+        );
+      }
+    }
+  }
+}

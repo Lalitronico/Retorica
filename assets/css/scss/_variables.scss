@@ -1,0 +1,189 @@
+// ==========================================================================
+// RETÓRICA - Variables SCSS
+// Premium Branding & Social Listening Agency
+// ==========================================================================
+
+// --------------------------------------------------------------------------
+// COLOR PALETTE - Warm Editorial Luxury
+// Sophisticated, inviting, premium feel
+// --------------------------------------------------------------------------
+
+// Base colors - Warm light theme
+$color-bg-primary: #FFFBF7;        // Warm ivory
+$color-bg-surface: #F7F3EE;        // Soft cream
+$color-bg-elevated: #FFFFFF;       // Pure white for cards
+$color-bg-contrast: #1F1D1A;       // Deep espresso (for contrast sections)
+$color-border: #E5DED3;            // Warm sand
+$color-border-subtle: #EDE8E1;     // Lighter sand
+
+// Text colors
+$color-text-primary: #1F1D1A;      // Deep espresso
+$color-text-secondary: #5C5650;    // Warm taupe
+$color-text-muted: #8A847C;        // Warm gray
+$color-text-subtle: #B5AFA7;       // Light taupe
+$color-text-on-dark: #FFFBF7;      // Light text for dark backgrounds
+
+// Accent colors - Rich terracotta (warm, sophisticated, bold)
+$color-accent: #C25D3A;            // Terracotta
+$color-accent-hover: #A84E2F;      // Deeper terracotta
+$color-accent-light: #E8A48E;      // Soft terracotta
+$color-accent-subtle: rgba(194, 93, 58, 0.1);
+$color-accent-glow: rgba(194, 93, 58, 0.25);
+
+// Secondary accent - Deep teal (for contrast)
+$color-secondary: #1A5A54;         // Deep teal/forest
+$color-secondary-hover: #0F4842;
+$color-secondary-light: #2D8A80;
+
+// Semantic colors
+$color-success: #2D8A5E;           // Forest green
+$color-warning: #D4A03B;           // Warm amber
+$color-error: #C94B4B;             // Muted red
+
+// Gradient definitions
+$gradient-hero: linear-gradient(180deg, #FFFBF7 0%, #F7F3EE 100%);
+$gradient-accent: linear-gradient(135deg, #C25D3A 0%, #D97856 100%);
+$gradient-surface: linear-gradient(180deg, #FFFFFF 0%, #F7F3EE 100%);
+$gradient-dark: linear-gradient(135deg, #1F1D1A 0%, #2A2723 100%);
+$gradient-radial: radial-gradient(ellipse at center, rgba(194, 93, 58, 0.06) 0%, transparent 70%);
+
+// --------------------------------------------------------------------------
+// TYPOGRAPHY
+// --------------------------------------------------------------------------
+
+// Font families - Elegant serif for headings to match logo style
+$font-heading: 'Playfair Display', 'Georgia', serif;
+$font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+$font-accent: 'DM Sans', sans-serif;  // For labels and UI elements
+$font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+// Font sizes - Fluid type scale
+$font-size-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.8125rem);
+$font-size-sm: clamp(0.8125rem, 0.775rem + 0.25vw, 0.875rem);
+$font-size-base: clamp(0.9375rem, 0.9rem + 0.25vw, 1rem);
+$font-size-md: clamp(1rem, 0.95rem + 0.3vw, 1.125rem);
+$font-size-lg: clamp(1.125rem, 1rem + 0.5vw, 1.25rem);
+$font-size-xl: clamp(1.25rem, 1.1rem + 0.75vw, 1.5rem);
+$font-size-2xl: clamp(1.5rem, 1.25rem + 1.25vw, 2rem);
+$font-size-3xl: clamp(1.875rem, 1.5rem + 1.875vw, 2.5rem);
+$font-size-4xl: clamp(2.25rem, 1.75rem + 2.5vw, 3.5rem);
+$font-size-5xl: clamp(2.75rem, 2rem + 3.75vw, 4.5rem);
+$font-size-display: clamp(3.5rem, 2.5rem + 5vw, 6rem);
+
+// Font weights
+$font-weight-regular: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+
+// Line heights
+$line-height-tight: 1.1;
+$line-height-snug: 1.25;
+$line-height-normal: 1.5;
+$line-height-relaxed: 1.625;
+$line-height-loose: 1.75;
+
+// Letter spacing
+$letter-spacing-tight: -0.025em;
+$letter-spacing-normal: 0;
+$letter-spacing-wide: 0.025em;
+$letter-spacing-wider: 0.05em;
+$letter-spacing-widest: 0.1em;
+
+// --------------------------------------------------------------------------
+// SPACING
+// --------------------------------------------------------------------------
+
+$space-1: 0.25rem;    // 4px
+$space-2: 0.5rem;     // 8px
+$space-3: 0.75rem;    // 12px
+$space-4: 1rem;       // 16px
+$space-5: 1.25rem;    // 20px
+$space-6: 1.5rem;     // 24px
+$space-8: 2rem;       // 32px
+$space-10: 2.5rem;    // 40px
+$space-12: 3rem;      // 48px
+$space-16: 4rem;      // 64px
+$space-20: 5rem;      // 80px
+$space-24: 6rem;      // 96px
+$space-32: 8rem;      // 128px
+
+// Section spacing
+$section-padding-mobile: $space-16;
+$section-padding-tablet: $space-20;
+$section-padding-desktop: $space-24;
+
+// --------------------------------------------------------------------------
+// LAYOUT
+// --------------------------------------------------------------------------
+
+$container-max-width: 1320px;
+$container-padding: $space-6;
+$container-padding-lg: $space-10;
+
+// Grid
+$grid-gap: $space-6;
+$grid-gap-lg: $space-8;
+
+// --------------------------------------------------------------------------
+// BREAKPOINTS
+// --------------------------------------------------------------------------
+
+$breakpoint-sm: 640px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 1024px;
+$breakpoint-xl: 1280px;
+$breakpoint-2xl: 1536px;
+
+// --------------------------------------------------------------------------
+// BORDERS & RADIUS
+// --------------------------------------------------------------------------
+
+$border-width: 1px;
+$border-width-thick: 2px;
+
+$radius-sm: 0.375rem;   // 6px
+$radius-md: 0.5rem;     // 8px
+$radius-lg: 0.75rem;    // 12px
+$radius-xl: 1rem;       // 16px
+$radius-2xl: 1.5rem;    // 24px
+$radius-full: 9999px;
+
+// --------------------------------------------------------------------------
+// SHADOWS (softer for light theme)
+// --------------------------------------------------------------------------
+
+$shadow-sm: 0 1px 2px rgba(31, 29, 26, 0.06);
+$shadow-md: 0 4px 6px -1px rgba(31, 29, 26, 0.08), 0 2px 4px -2px rgba(31, 29, 26, 0.04);
+$shadow-lg: 0 10px 15px -3px rgba(31, 29, 26, 0.1), 0 4px 6px -4px rgba(31, 29, 26, 0.06);
+$shadow-xl: 0 20px 25px -5px rgba(31, 29, 26, 0.12), 0 8px 10px -6px rgba(31, 29, 26, 0.08);
+$shadow-glow: 0 0 40px rgba(194, 93, 58, 0.2);
+$shadow-glow-sm: 0 0 20px rgba(194, 93, 58, 0.15);
+$shadow-card: 0 2px 12px rgba(31, 29, 26, 0.08);
+
+// --------------------------------------------------------------------------
+// TRANSITIONS
+// --------------------------------------------------------------------------
+
+$transition-fast: 150ms;
+$transition-base: 300ms;
+$transition-slow: 500ms;
+$transition-slower: 700ms;
+
+$ease-out: cubic-bezier(0.33, 1, 0.68, 1);
+$ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+$ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+$ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+// --------------------------------------------------------------------------
+// Z-INDEX
+// --------------------------------------------------------------------------
+
+$z-base: 0;
+$z-elevated: 10;
+$z-dropdown: 100;
+$z-sticky: 200;
+$z-fixed: 300;
+$z-modal-backdrop: 400;
+$z-modal: 500;
+$z-toast: 600;
